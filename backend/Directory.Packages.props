@@ -30,4 +30,6 @@
 
     <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.24.0.138807" />
 
+    <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.2" />
+
   </ItemGroup></Project>
